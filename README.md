@@ -106,4 +106,4 @@ Testing:    pytest, hypothesis, pytest-cov
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE). Local models only; no paid API at runtime.
